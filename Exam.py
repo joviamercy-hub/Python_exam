@@ -28,8 +28,14 @@ print(sum)
 
 #1(i)
 def rectangle_area(length,width):
-    rectangle = length * width
-    print(rectangle)
+    area = length * width
     print(f'')
-    
+
+# 2 
+Mathematics = 85
+Database_systems =78
+Web_development = 92
+print =(f'')
+
+
 
